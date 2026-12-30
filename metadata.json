@@ -1,0 +1,8 @@
+{
+  "name": "Remix Global Voice Text to Speech",
+  "description": "Instantly convert text into multilingual MP3 audio files with easy sharing, translation, and playback controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
